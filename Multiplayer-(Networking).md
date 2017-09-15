@@ -8,3 +8,5 @@ References:
 3. [Orfeasel's Introduction to Networking](http://orfeasel.com/category/ue_tuts/networking/)
 
 4. [Tom Looman's Survival Game Networking](https://wiki.unrealengine.com/Survival_Sample_Game:_Section_5)
+
+5. [Amazon EC2 Free Tier](https://aws.amazon.com/free/)
