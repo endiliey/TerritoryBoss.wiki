@@ -1,6 +1,10 @@
 # Networking
 
-Concept:
-GameSparks Matchmaking and starting dedicated servers on AWS
+References:
+1. [Unreal Official Networking Documentation](https://docs.unrealengine.com/latest/INT/Gameplay/Networking/)
 
-https://unrealxeditor.wordpress.com/2016/06/30/gamesparks-matchmaking-and-starting-dedicated-servers-on-aws/
+2. [GameSparks Matchmaking and starting dedicated servers on AWS](https://unrealxeditor.wordpress.com/2016/06/30/gamesparks-matchmaking-and-starting-dedicated-servers-on-aws/)
+
+3. [Orfeasel's Introduction to Networking](http://orfeasel.com/category/ue_tuts/networking/)
+
+4. [Tom Looman's Survival Game Networking](https://wiki.unrealengine.com/Survival_Sample_Game:_Section_5)
