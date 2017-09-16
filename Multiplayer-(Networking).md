@@ -10,3 +10,5 @@ References:
 4. [Tom Looman's Survival Game Networking](https://wiki.unrealengine.com/Survival_Sample_Game:_Section_5)
 
 5. [Amazon EC2 Free Tier](https://aws.amazon.com/free/)
+
+6. [Tips Sending UDP to AWS Server](https://unrealxeditor.wordpress.com/2017/05/06/tip-sending-udp-requests-to-aws-server/)
