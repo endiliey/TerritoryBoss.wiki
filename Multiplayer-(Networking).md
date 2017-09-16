@@ -12,3 +12,5 @@ References:
 5. [Amazon EC2 Free Tier](https://aws.amazon.com/free/)
 
 6. [Tips Sending UDP to AWS Server](https://unrealxeditor.wordpress.com/2017/05/06/tip-sending-udp-requests-to-aws-server/)
+
+7. [GameSpark Tutorial](https://forums.unrealengine.com/community/community-content-tools-and-tutorials/101086-gamespark-tutorial)
